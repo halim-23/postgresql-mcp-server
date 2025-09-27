@@ -1,0 +1,58 @@
+{
+  "name": "postgresql-mcp-server",
+  "version": "1.0.0",
+  "description": "A comprehensive PostgreSQL Model Context Protocol (MCP) server providing full database operation capabilities for AI agents",
+  "main": "src/server.js",
+  "type": "module",
+  "bin": {
+    "postgresql-mcp-server": "./src/server.js"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --inspect src/server.js",
+    "test": "node test/test-client.js",
+    "verify": "node scripts/verify-installation.js",
+    "build": "echo 'No build step required'",
+    "lint": "echo 'Linting not configured yet'",
+    "postinstall": "node scripts/setup.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "postgresql",
+    "database",
+    "ai-agent",
+    "sql",
+    "claude",
+    "chatgpt",
+    "anthropic",
+    "openai"
+  ],
+  "author": {
+    "name": "PostgreSQL MCP Server",
+    "email": "your-email@example.com"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourusername/postgresql-mcp-server.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/postgresql-mcp-server/issues"
+  },
+  "homepage": "https://github.com/yourusername/postgresql-mcp-server#readme",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.18.2",
+    "pg": "^8.16.3"
+  },
+  "devDependencies": {},
+  "peerDependencies": {},
+  "optionalDependencies": {},
+  "funding": {
+    "type": "github",
+    "url": "https://github.com/sponsors/yourusername"
+  }
+}
