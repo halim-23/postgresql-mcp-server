@@ -34,7 +34,7 @@ A comprehensive **PostgreSQL Model Context Protocol (MCP) server** that provides
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/postgresql-mcp-server.git
+git clone https://github.com/halim-23/postgresql-mcp-server.git
 cd postgresql-mcp-server
 
 # Install dependencies
@@ -242,8 +242,8 @@ npm run dev
 ## 🤝 Support
 
 ### Getting Help
-- **Issues**: [GitHub Issues](https://github.com/yourusername/postgresql-mcp-server/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/yourusername/postgresql-mcp-server/discussions)
+- **Issues**: [GitHub Issues](https://github.com/halim-23/postgresql-mcp-server/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/halim-23/postgresql-mcp-server/discussions)
 - **Documentation**: Check the [docs](docs/) directory
 
 ### Common Issues
@@ -273,10 +273,10 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📊 Stats
 
-![GitHub stars](https://img.shields.io/github/stars/yourusername/postgresql-mcp-server?style=social)
-![GitHub forks](https://img.shields.io/github/forks/yourusername/postgresql-mcp-server?style=social)
-![GitHub issues](https://img.shields.io/github/issues/yourusername/postgresql-mcp-server)
-![GitHub pull requests](https://img.shields.io/github/issues-pr/yourusername/postgresql-mcp-server)
+![GitHub stars](https://img.shields.io/github/stars/halim-23/postgresql-mcp-server?style=social)
+![GitHub forks](https://img.shields.io/github/forks/halim-23/postgresql-mcp-server?style=social)
+![GitHub issues](https://img.shields.io/github/issues/halim-23/postgresql-mcp-server)
+![GitHub pull requests](https://img.shields.io/github/issues-pr/halim-23/postgresql-mcp-server)
 
 ---
 
